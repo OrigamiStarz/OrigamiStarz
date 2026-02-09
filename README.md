@@ -2,7 +2,7 @@
 
 I’m a computer science student at **UC San Diego**!
 
-I’ve worked across research, product engineering, and infra — from shipping internal tools at Amazon,  
+I’ve worked across research, software engineering, and infra — from shipping internal tools at Amazon,  
 to auditing AI systems for privacy and bias, to building games and hackathon projects for fun
 
 ---
