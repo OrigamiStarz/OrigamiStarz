@@ -12,9 +12,9 @@ to auditing AI systems for privacy and bias, to building games and hackathon pro
 - **Software engineering** — with a focus on building reliable, scalable, and maintainable systems
 - **AI / ML** — especially computer vision, bias, and real-world deployment risks  
 - **Security, privacy, & trust** — threat modeling, secure system design, privacy-first architectures  
-<!-- - **Systems & infrastructure** — low-level concepts, cloud infra, APIs, and things that break in production -->
 - **Creative computing** — games, graphics, UI, and the occasional music composition  
 - **Mentorship & community** — helping people get unstuck and feel like they belong in tech
+<!-- - **Systems & infrastructure** — low-level concepts, cloud infra, APIs, and things that break in production -->
 
 ---
 
